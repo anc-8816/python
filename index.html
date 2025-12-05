@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python 網頁語法下載</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap">
+    <style>
+        /* 整體背景和文字風格 */
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #1c1c1c;
+            color: #FFFFFF;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        /* 頁面頂部區域 */
+        header {
+            background-color: #306998;
+            color: white;
+            text-align: center;
+            padding: 50px 0;
+            font-size: 2.5em;
+            font-weight: bold;
+        }
+
+        /* 主內容區 */
+        .content {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .intro {
+            font-size: 1.2em;
+            margin: 20px 0;
+        }
+
+        /* 程式碼展示區 */
+        .code {
+            background-color: #282C34;
+            color: #FFD43B;
+            padding: 20px;
+            font-family: 'Source Code Pro', monospace;
+            border-radius: 8px;
+            margin: 20px auto;
+            width: 80%;
+            text-align: left;
+            font-size: 1.1em;
+        }
+
+        /* 按鈕樣式 */
+        .download-btn {
+            background-color: #FFD43B;
+            color: #306998;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 30px;
+            transition: background-color 0.3s;
+        }
+
+        .download-btn:hover {
+            background-color: #FFDB58;
+        }
+
+        /* 動畫效果 */
+        .fade-in {
+            animation: fadeIn 2s ease-in;
+        }
+
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+            }
+            100% {
+                opacity: 1;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        Python 網頁語法下載
+    </header>
+    <div class="content fade-in">
+        <p class="intro">歡迎來到我們的 Python 主題網頁！在這裡，你可以下載專為網頁設計的 Python 語法。</p>
+
+        <!-- 程式碼展示區 -->
+        <div class="code">
+            <pre>
+def hello_world():
+    print("Hello, Python World!")
+            </pre>
+        </div>
+
+        <!-- 下載按鈕 -->
+        <a href="python_code.zip" download>
+            <button class="download-btn">下載 Python 語法</button>
+        </a>
+    </div>
+</body>
+</html>
